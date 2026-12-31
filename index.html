@@ -36,22 +36,24 @@
 <div class="hero-grid">
 <div>
 <div class="kicker">Karachi &middot; Advocates &amp; Legal Consultants</div>
-<h1>Advocates &amp; Legal Consultants in Karachi</h1>
-<p class="lead">Seelro &amp; Co. Law Associates is a Karachi law firm with Adv. Farhan Khan Seelro, Adv. Tooba Jumani, Adv. Saifullah Magsi, Adv. Ismail Aftab Malik and Adv. Taqi Kazmi, Advocates High Court. Adv. Saifullah Magsi is the firm's Managing Partner. The firm advises and represents clients in civil, criminal, family, banking, corporate, revenue, rent, insurance and labour matters before the district courts and the Sindh High Court, and reports to every client after every hearing.</p>
+<h1>Seelro &amp; Co. Law Associates</h1>
+<p class="lead"><b>A law firm in Karachi.</b> Seelro &amp; Co. Law Associates is a firm of advocates and legal consultants, with Adv. Farhan Khan Seelro, Adv. Tooba Jumani, Adv. Saifullah Magsi, Adv. Ismail Aftab Malik and Adv. Taqi Kazmi, Advocates High Court. Adv. Saifullah Magsi is the firm's Managing Partner. The firm advises and represents clients in civil, criminal, family, banking, corporate, revenue, rent, insurance and labour matters before the district courts and the Sindh High Court, and reports to every client after every hearing.</p>
 <div class="cta">
 <a class="btn whitefill" href="contact.html#consult">Book a Consultation</a>
 <a class="btn white" href="practice-areas.html">Explore Practice Areas</a>
 </div>
+<div class="chips"><span>Civil</span><span>Criminal</span><span>Family</span><span>Banking</span><span>Corporate</span><span>Revenue</span><span>Rent</span><span>Insurance</span><span>Labour</span></div>
 </div>
 <div class="hero-img rv"><img src="assets/img/sindh-high-court-library.jpg" alt="Law reports in the Library of the Sindh High Court, Karachi"><div class="cap">The Library of the Sindh High Court, Karachi</div></div>
 </div>
 <div class="stats">
-<div><b>09</b><span>Practice Areas</span></div>
+<div><b data-count="9">09</b><span>Practice Areas</span></div>
 <div><b>High Court</b><span>Advocacy</span></div>
 <div><b>Karachi</b><span>Upper Gizri Chamber</span></div>
 </div>
 </div>
 </div>
+<div class="marquee" aria-hidden="true"><div class="track"><span>Civil Law</span><i>&#9670;</i><span>Criminal Law</span><i>&#9670;</i><span>Family Law</span><i>&#9670;</i><span>Banking Law</span><i>&#9670;</i><span>Corporate Law</span><i>&#9670;</i><span>Revenue Law</span><i>&#9670;</i><span>Rent Law</span><i>&#9670;</i><span>Insurance Law</span><i>&#9670;</i><span>Labour Law</span><i>&#9670;</i><span>Civil Law</span><i>&#9670;</i><span>Criminal Law</span><i>&#9670;</i><span>Family Law</span><i>&#9670;</i><span>Banking Law</span><i>&#9670;</i><span>Corporate Law</span><i>&#9670;</i><span>Revenue Law</span><i>&#9670;</i><span>Rent Law</span><i>&#9670;</i><span>Insurance Law</span><i>&#9670;</i><span>Labour Law</span><i>&#9670;</i></div></div>
 <section>
 <div class="wrap">
 <div class="split">
@@ -236,5 +238,13 @@ var text='Consultation Request, Seelro & Co. Website%0AName: '+encodeURIComponen
 var dt=document.getElementById('cf-date'),tm=document.getElementById('cf-time');if(dt&&tm&&(dt.value||tm.value)){text+='%0APreferred appointment: '+encodeURIComponent((dt.value||'')+' '+(tm.value||''));}window.open('https://wa.me/923013530007?text='+text,'_blank');});}
 </script>
 
+<script>
+(function(){var el=document.querySelector('[data-count]');if(!el)return;
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var target=parseInt(el.getAttribute('data-count'),10),start=null;
+function tick(t){if(!start)start=t;var p=Math.min((t-start)/1100,1);
+el.textContent=('0'+Math.round(target*p)).slice(-2);
+if(p<1)requestAnimationFrame(tick);}requestAnimationFrame(tick);})();
+</script>
 </body>
 </html>
