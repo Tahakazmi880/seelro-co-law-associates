@@ -153,3 +153,49 @@ footer .fine{border-top:1px solid rgba(255,255,255,.16);padding:22px 0;font-size
 .courts figcaption{font-size:13px;letter-spacing:.06em;padding:10px 4px 2px;color:var(--grey)}
 @media(max-width:900px){.courts{grid-template-columns:1fr}.courts img{height:auto}}
 .wordmark{font-family:'Fraunces',Georgia,serif;font-size:clamp(50px,10.6vw,148px);line-height:.96;color:rgba(255,255,255,.13);text-align:center;padding:30px 0 4px;letter-spacing:.03em;white-space:nowrap;overflow:hidden}
+
+/* SignX-style motion pass 2026-12-31: animation only, own identity kept */
+html,body{overflow-x:hidden}
+@keyframes heroUp{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes heroImg{from{opacity:0;transform:translateY(26px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes glowMove{0%,100%{background-position:78% 8%}50%{background-position:62% 22%}}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hero:before{background:radial-gradient(ellipse 70% 55% at 78% 8%,rgba(255,255,255,.12),transparent 60%);background-size:160% 160%;animation:glowMove 9s ease-in-out infinite}
+.hero .kicker,.hero h1,.hero p.lead,.hero .cta,.hero .stats{animation:heroUp .9s cubic-bezier(.22,.8,.3,1) both}
+.hero h1{animation-delay:.12s}.hero p.lead{animation-delay:.26s}.hero .cta{animation-delay:.4s}.hero .stats{animation-delay:.55s}
+.hero-img{animation:heroImg 1.05s .3s cubic-bezier(.22,.8,.3,1) both}
+.hero-img img{animation:floatY 7s ease-in-out 1.6s infinite}
+.pagehero .kicker,.pagehero h1,.pagehero p{animation:heroUp .85s cubic-bezier(.22,.8,.3,1) both}
+.pagehero h1{animation-delay:.1s}.pagehero p{animation-delay:.22s}
+.rv{transform:translateY(30px);transition:opacity .85s cubic-bezier(.22,.8,.3,1),transform .85s cubic-bezier(.22,.8,.3,1)}
+.grid .rv:nth-child(2),.steps .rv:nth-child(2){transition-delay:.08s}
+.grid .rv:nth-child(3),.steps .rv:nth-child(3){transition-delay:.16s}
+.grid .rv:nth-child(4),.steps .rv:nth-child(4){transition-delay:.24s}
+.grid .rv:nth-child(5){transition-delay:.32s}
+.card,.team-card,.contact-item,.step{transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.card:hover,.team-card:hover,.contact-item:hover{transform:translateY(-6px);box-shadow:0 20px 42px rgba(0,0,0,.10);border-color:var(--black)}
+.step:hover{transform:translateY(-4px)}
+.btn:active{transform:scale(.98)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;position:relative;z-index:1;animation:heroUp .9s .48s cubic-bezier(.22,.8,.3,1) both}
+.chips span{border:1px solid rgba(255,255,255,.35);color:#eee;padding:7px 14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;transition:.25s}
+.chips span:hover{background:#fff;color:#000;transform:translateY(-2px)}
+.marquee:hover .track{animation-play-state:paused}
+details .ans{animation:heroUp .45s ease both}
+header{transition:box-shadow .3s ease}
+.burger{min-width:44px;min-height:44px}
+.nav ul a{display:inline-block;padding:10px 0}
+@media(max-width:900px){.hero{padding-top:76px}section{padding:76px 0}.hero h1{font-size:clamp(40px,9vw,64px)}}
+@media(max-width:640px){
+ .wrap{padding:0 18px}.hero{padding-top:56px}.hero p.lead{font-size:16.5px}
+ .hero .cta .btn{flex:1 1 100%;text-align:center;padding:16px 18px}
+ .stats div{flex:1 1 42%;margin-right:0;padding:18px 12px 22px 0}
+ .topline .wrap{justify-content:center;text-align:center}
+ .team-card .body{padding:24px 20px}.card{padding:28px 22px}
+ .nav ul a{padding:12px 0;width:100%}
+ .chips span{font-size:11px;padding:6px 11px}
+ section{padding:64px 0}.band{padding:64px 0}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .rv{opacity:1;transform:none}
+}
